@@ -37,3 +37,11 @@ multi-node-cluster-control-plane     Ready    control-plane   1m    v1.32.2
 multi-node-cluster-worker            Ready    <none>          1m    v1.32.2
 multi-node-cluster-worker2           Ready    <none>          1m    v1.32.2
 ```
+
+
+### 4. Cleaning Up
+
+When you are done testing, you can tear down the cluster and all its associated container nodes with a single command:
+```
+kind delete cluster --name multi-node-cluster
+```
