@@ -14,3 +14,12 @@ nodes:
   - role: worker
   - role: worker
 ```
+**N.B:** You can add or remove - role: worker lines depending on how many worker nodes you want.
+
+
+### 2. Provision the Cluster
+
+Run the `kind create cluster` command, passing the configuration file using the `--config` flag. You can also give your cluster a custom name with the `--name` flag:
+```
+kind create cluster --name multi-node-cluster --config kind-config.yaml
+```
