@@ -23,3 +23,17 @@ Run the `kind create cluster` command, passing the configuration file using the 
 ```
 kind create cluster --name multi-node-cluster --config kind-config.yaml
 ```
+
+### 3. Verify the Cluster
+
+Once the provisioning is complete, verify that your multi-node topology is up and running using kubectl:
+```
+kubectl get nodes
+```
+**Expected output:**
+```
+NAME                                 STATUS   ROLES           AGE   VERSION
+multi-node-cluster-control-plane     Ready    control-plane   1m    v1.32.2
+multi-node-cluster-worker            Ready    <none>          1m    v1.32.2
+multi-node-cluster-worker2           Ready    <none>          1m    v1.32.2
+```
